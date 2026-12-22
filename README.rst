@@ -6,7 +6,7 @@ EcoPy: Python for Ecological Data Analyses
    
 **EcoPy** provides tools for ecological data analyses. In general, it focuses on multivariate data analysis, which can be useful in any field, but with particular attention to those methods widely used in ecology. `The homepage, with full documentation and examples, can be found here <http://ecopy.readthedocs.io>`_
 
-Install via 'pip install ecopy'
+Install via 'pip install https://github.com/maurobio/ecopy/archive/master.zip'
 
 What's New
 =======
